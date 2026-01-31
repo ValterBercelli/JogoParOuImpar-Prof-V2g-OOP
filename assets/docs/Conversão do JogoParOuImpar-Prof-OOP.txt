@@ -1,0 +1,33 @@
+Conversão do JogoParOuImpar-Prof (2g) em Orientação à Objetos.
+==============================================================
+
+Novo Projeto - JogoParOuImpar-Prof-V2g-OOP
+------------------------------------------
+A ideia é separar responsabilidades em classes:
+  (Clean Code) - (Princípio da Responsabilidade Única).
+
+GerenciadorTema: Controla apenas o visual claro/escuro.
+
+RepositorioRanking: Cuida apenas dos dados (salvar, carregar, ordenar).
+
+MotorJogo: Cuida apenas da matemática e das regras do jogo (sem mexer na tela).
+
+InterfaceUsuario: É a "ponte". Ela ouve os cliques, atualiza as imagens, mostra os resultados e conecta tudo.
+
+- - - x x x - - -
+
+/index.html
+/assets
+/assets/css/
+ ├── parouimpar.css
+/assets/js/
+ ├── parouimpar.js
+ ├── .....Arquivo JS, com todas as classes/objetos e a lógica de Processamento
+/imagens/
+ ├── ...imagens...
+/icones/
+ ├── ...icones...  
+/docs/
+ ├── ...documentação...  
+
+- - - x x x - - -

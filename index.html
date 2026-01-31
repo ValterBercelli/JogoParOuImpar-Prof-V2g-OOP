@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Par ou Ímpar (POO-V2g)</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="shortcut icon" href="./assets/icones/ParOuImpar_Icone.png" type="image/x-icon">
+    <link rel="stylesheet" href="./assets/css/parouimpar.css" />
+  </head>
+
+  <body data-tema="escuro">
+    <div class="app">
+
+      <header class="cabecalho">
+        <div class="titulo">
+          <div class="tituloEsquerdo">
+            <h1><span class="icone">✋</span> Par ou Ímpar</h1>
+          </div>
+          <div class="tituloDireito">
+            <h2>Escolha par ou ímpar, um número e veja quem vence.</h2>
+          </div>
+        </div>
+
+        <button id="botaoTema" class="tema-toggle" type="button">
+          <span class="icone-tema">☾</span>
+          <span class="texto-tema">Tema escuro</span>
+        </button>
+      </header>
+
+      <section class="coluna esquerda">
+
+        <h2>Configurações</h2>
+
+        <div class="grupo">
+          <label for="nomeJogador">Seu nome</label>
+          <input id="nomeJogador" type="text" placeholder="Digite seu nome" autofocus autocomplete="off"/>
+        </div>
+
+        <div class="grupo">
+          <label>Par ou Ímpar</label>
+          <div class="opcoes-linha">
+            <button class="botao-opcao ativo" data-tipo="par">Par</button>
+            <button class="botao-opcao" data-tipo="impar">Ímpar</button>
+          </div>
+        </div>
+
+        <div class="grupo">
+          <label>Número (1 a 5)</label>
+          <div class="numeros-linha" id="numerosJogador">
+            <button class="botao-numero ativo" data-numero="1">1</button>
+            <button class="botao-numero" data-numero="2">2</button>
+            <button class="botao-numero" data-numero="3">3</button>
+            <button class="botao-numero" data-numero="4">4</button>
+            <button class="botao-numero" data-numero="5">5</button>
+          </div>
+        </div>
+
+        <div class="acoes">
+          <button id="botaoJogar" class="botao-principal">Jogar</button>
+          <button id="botaoLimpar" class="botao-secundario">Limpar ranking</button>
+        </div>
+
+        <div class="resultado" id="painelResultado">
+          <p id="textoSoma">Aguardando jogada...</p>
+          <p>Resultado: <strong id="textoParImpar">–</strong></p>
+
+          <div id="painelVencedor" class="resultado-vencedor" style="display:none;">
+            <span id="iconeVencedor">🏆</span>
+            <span id="textoVencedor">Vitória de ...</span>
+          </div>
+        </div>
+
+      </section>
+
+      <section class="coluna direita">
+
+        <div class="painel-maos">
+          <div class="jogador-painel" id="painelJogador">
+            <h3>Jogador: <span id="nomeJogadorLabel">Você</span></h3>
+            <img src="./assets/imagens/mao-1.png" id="imagemJogador" alt="Mão do jogador" />
+            <p id="textoEscolhaJogador"></p>
+          </div>
+
+          <div class="jogador-painel" id="painelComputador">
+            <h3>Computador</h3>
+            <img src="./assets/imagens/Interrogacao.png" id="imagemComputador" alt="Mão do computador" />
+            <p id="textoEscolhaComputador"></p>
+          </div>
+        </div>
+
+        <div class="ranking-card">
+          <div class="ranking-header">
+            <h3 id="rankingTop"><strong>Ranking Top</strong></h3>
+          </div>
+          
+          <div class="ranking-tabela-container">
+            <table class="ranking-tabela">
+              <thead>
+                <tr>
+                  <th class="col-nome"><strong>Nome</strong></th>
+                  <th class="col-vitorias"><strong>Vitórias</strong></th>
+                  <th class="col-partidas"><strong>Partidas</strong></th>
+                </tr>
+              </thead>
+            </table>
+            
+            <div class="ranking-scroll">
+              <table class="ranking-tabela">
+                <tbody id="rankingCorpo">
+                  </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+      </section>
+
+      <footer class="rodape">
+        <div class="power">
+          <p><strong>Powered by Bercelli</strong></p>
+          <img src="./assets/imagens/LogoBercelli_RepoGit.png" alt="Powered by Bercelli">
+        </div>
+      </footer>
+
+    </div>
+
+    <script src="./assets/js/parouimpar.js"></script>
+  </body>
+</html>
